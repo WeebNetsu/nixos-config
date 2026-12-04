@@ -108,20 +108,20 @@
           }
           {
             "key" = "ctrl+shift+v";
-            "command" = "markdown-preview-enhanced.openPreview";
+            "command" = "-markdown-preview-enhanced.openPreview";
             # with no "when" this effectively acts as a deleted item
           }
-          {
-            "key" = "ctrl+shift+v";
-            "command" = "-markdown-preview-enhanced.openPreview";
-          }
+          # {
+          #   "key" = "ctrl+shift+v";
+          #   "command" = "-markdown-preview-enhanced.openPreview";
+          # }
           {
             "key" = "ctrl+shift+v";
             "command" = "-markdown.togglePreview";
           }
           {
             "key" = "ctrl+shift+v";
-            "command" = "markdown.togglePreview";
+            "command" = "-markdown.showPreview";
           }
         ];
         userSettings = {
