@@ -77,6 +77,7 @@
     qbittorrent
     zip
     libreoffice
+    # chromium
     # librewolf
     gnome-calculator
     gnome-calendar
