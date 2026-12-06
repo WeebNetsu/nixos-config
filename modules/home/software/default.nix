@@ -12,5 +12,6 @@
     ./bash.nix
     ./gpg.nix
     ./zed-editor.nix
+    ./librewolf.nix
   ];
 }
