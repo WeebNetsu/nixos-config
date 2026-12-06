@@ -140,7 +140,7 @@
     gimp-with-plugins
 
     # gaming
-    # heroic
+    heroic
     # lsfg-vk # lossless scaling
     # lsfg-vk-ui
     # for mod organizer 2
@@ -152,6 +152,8 @@
 
     # virtualization https://www.youtube.com/watch?v=T68CTiudCVI
     # ovmf
+
+    # gnome-disk-utility
 
     # dolphin fix weird dark mode
     kdePackages.breeze
