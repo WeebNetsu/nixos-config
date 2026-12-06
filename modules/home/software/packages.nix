@@ -73,7 +73,7 @@
     lmstudio
     # nemo
     rclone # actually good nextcloud/megasync alternative
-    # sublime4
+    sublime4
     qbittorrent
     zip
     libreoffice
