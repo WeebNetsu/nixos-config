@@ -5,7 +5,7 @@
 
 {
   programs.vscodium = {
-    enable = true;
+    enable = false;
     package = pkgs.vscodium-fhs; # this packages simulates a normal fs so extensions work with less tweaking
     profiles = {
       default = {
