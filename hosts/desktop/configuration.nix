@@ -41,15 +41,15 @@ in
   };
 
   # Extra SSD 2 (sdb3)
-  # fileSystems."/mnt/games" = {
-  #   device = "/dev/disk/by-uuid/bcccae24-b0e0-4ec6-81e7-7db95b41a4a0";
-  #   fsType = "ext4";
-  #   options = [
-  #     "defaults"
-  #     "nofail"
-  #     "x-systemd.automount"
-  #   ];
-  # };
+  fileSystems."/mnt/games" = {
+    device = "/dev/disk/by-uuid/1e972544-8075-4c64-9c24-5224a9e86ade";
+    fsType = "ext4";
+    options = [
+      "defaults"
+      "nofail"
+      "x-systemd.automount"
+    ];
+  };
 
   # Set your time zone.
   time.timeZone = "Africa/Johannesburg";
