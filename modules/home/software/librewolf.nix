@@ -5,7 +5,7 @@
 
 {
   programs.librewolf = {
-    enable = true;
+    enable = false;
 
     # profiles = {
     #   netsu = {
