@@ -165,6 +165,7 @@ in
     graphics.enable = true;
     # if I wanna start gaming, add below line
     graphics.enable32Bit = true;
+    steam-hardware.enable = true; # vr
 
     nvidia = {
       modesetting.enable = true;
