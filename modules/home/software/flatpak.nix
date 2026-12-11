@@ -11,6 +11,7 @@
   services.flatpak.packages = [
     "com.actualbudget.actual"
     "net.ankiweb.Anki"
+    "org.signal.Signal"
     # "https://chrisdkn.github.io/Amethyst-Mod-Manager/amethyst.flatpakref"
     # "com.google.AndroidStudio"
   ];
