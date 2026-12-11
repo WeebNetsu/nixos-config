@@ -39,6 +39,7 @@
             "portainer_data:/data"
           ];
           extraOptions = [ "--name=portainer" ];
+          cmd = [ "--no-setup-token" ];
         };
       };
     };
