@@ -12,6 +12,7 @@
     "com.actualbudget.actual"
     "net.ankiweb.Anki"
     "org.signal.Signal"
+    "com.slack.Slack"
     # "https://chrisdkn.github.io/Amethyst-Mod-Manager/amethyst.flatpakref"
     # "com.google.AndroidStudio"
   ];
