@@ -52,16 +52,17 @@
   # environment.
   home.packages = with pkgs; [
     brave
-    drawing
+    # drawing
     # blueman
     bs-manager
     mongodb-compass
     brightnessctl # laptop change screen brightness
     pinentry-all # for gpg to work nicely
-    slack
+    # slack # crashes on notification receive
     telegram-desktop
     discord
     handbrake
+    pinta
     sqlitebrowser
     audacity
     # gparted-full
