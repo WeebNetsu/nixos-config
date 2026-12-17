@@ -20,7 +20,7 @@
     wget
     os-prober
     htop
-    nvtopPackages.nvidia
+    nvtop
     nixfmt # format nix code
     trash-cli
     tldr
@@ -39,7 +39,7 @@
     # gcr
 
     # sexy cursor for hyprland
-    inputs.rose-pine-hyprcursor.packages.${pkgs.system}.default
+    inputs.rose-pine-hyprcursor.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # seahorse # GUI to manage your passwords and see if it's unlocked
     # polkit_gnome # Required for many apps to ask for permission
