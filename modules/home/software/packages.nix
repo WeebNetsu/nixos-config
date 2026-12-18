@@ -96,6 +96,7 @@
     newsflash # rss reader
     lm_sensors # see pc temps
     openssl
+    super-productivity
 
     #development
     dig
