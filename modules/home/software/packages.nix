@@ -142,7 +142,7 @@
     gimp-with-plugins
 
     # gaming
-    heroic
+    # heroic # crashes
     # lsfg-vk # lossless scaling
     # lsfg-vk-ui
     # for mod organizer 2

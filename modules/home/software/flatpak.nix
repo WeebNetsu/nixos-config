@@ -13,6 +13,7 @@
     "net.ankiweb.Anki"
     "org.signal.Signal"
     "com.slack.Slack"
+    "com.heroicgameslauncher.hgl"
     # "https://chrisdkn.github.io/Amethyst-Mod-Manager/amethyst.flatpakref"
     # "com.google.AndroidStudio"
   ];
