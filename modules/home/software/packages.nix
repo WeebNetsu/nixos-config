@@ -60,7 +60,7 @@
     pinentry-all # for gpg to work nicely
     # slack # crashes on notification receive
     telegram-desktop
-    discord
+    # discord # crashes
     handbrake
     pinta
     sqlitebrowser

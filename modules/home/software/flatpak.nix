@@ -14,6 +14,7 @@
     "org.signal.Signal"
     "com.slack.Slack"
     "com.heroicgameslauncher.hgl"
+    "com.discordapp.Discord"
     # "https://chrisdkn.github.io/Amethyst-Mod-Manager/amethyst.flatpakref"
     # "com.google.AndroidStudio"
   ];
