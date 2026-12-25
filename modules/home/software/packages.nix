@@ -62,7 +62,7 @@
     telegram-desktop
     opencode-desktop
     # discord # crashes
-    handbrake
+    # handbrake
     pinta
     sqlitebrowser
     audacity
