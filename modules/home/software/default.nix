@@ -8,7 +8,7 @@
     ./nh.nix
     ./flatpak.nix
     ./packages.nix
-    ./flutter.nix
+    # ./flutter.nix
     ./bash.nix
     ./gpg.nix
     ./zed-editor.nix
