@@ -151,6 +151,14 @@ in
     #       }
     #   }
     # '';
+
+    mime = {
+      enable = true;
+      defaultApplications = {
+        # dolphin is now my default file manager
+        "inode/directory" = [ "org.kde.dolphin.desktop" ];
+      };
+    };
   };
 
   home-manager = {
