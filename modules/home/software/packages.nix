@@ -60,6 +60,7 @@
     pinentry-all # for gpg to work nicely
     # slack # crashes on notification receive
     telegram-desktop
+    opencode-desktop
     # discord # crashes
     handbrake
     pinta
@@ -130,6 +131,7 @@
     beam28Packages.rebar3
     # ---- needed by gleam ----
     mkcert # make certs locally (wildduck)
+    claude-code
 
     # inputs.comfyui-nix.packages.${pkgs.system}.comfyui-cuda
     # unstable packages
