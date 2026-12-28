@@ -33,6 +33,7 @@
   # own dedicated files, instead we can just list them here
   programs = {
     obsidian.enable = true;
+    # thunderbird.enable = true; # crashing
     # distrobox.enable = true;
     # zoom-us.enable = true;
     # element-desktop.enable = true;
