@@ -61,7 +61,7 @@ in
   home.packages = with pkgs; [
     # jdk17
     jdk21
-    firebase-tools
+    # firebase-tools
     qemu_kvm
     androidSdk
     flutter
