@@ -69,6 +69,7 @@ in
       "docker"
       "libvirtd"
       "adbusers"
+      "kvm"
       #   "cdrom"
       #   "storage"
     ];
