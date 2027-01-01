@@ -23,8 +23,8 @@ PLEASE-READ-THIS-clear-space-update-justfile-code-before-running:
     # get the nix version numbers, read them and add it to the next command
     # sudo nh clean all --dry 
 
-    # seq are the version numbers, I like to NOT delete my very first generation, and my latest, so I usually choose my 2nd oldest to my 2nd newest generations
-    sudo nix-env -p /nix/var/nix/profiles/system --delete-generations $(seq 59 123)
+    # seq are the version numbers, I like to NOT delete my very first generation, and my latest, so I usually choose to keep my oldest to my newest or 2nd newest generations
+    sudo nix-env -p /nix/var/nix/profiles/system --delete-generations $(seq 2 49)
 
     # clean up all the messy leftovers
     sudo nix-collect-garbage
